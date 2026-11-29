@@ -5,7 +5,7 @@ export const personalInfo = {
   role: 'Desarrollador Frontend & Sistemas Embebidos / IoT',
   location: 'Colima, México',
   email: 'adrianemilianolopezavalos@gmail.com',
-  avatar: '/images/emilianoPhoto.webp',
+  avatar: '/images/EmilianoPhoto.webp',
   availability: 'Disponible para prácticas profesionales y posiciones Junior',
   heroSummary:
     'Estudiante de Ingeniería en Tecnologías de Internet en la Universidad de Colima. Construyo aplicaciones web modernas con Vue.js y TypeScript, así como prototipos de hardware e IoT basados en ESP32.',
@@ -56,7 +56,7 @@ export const projects: Project[] = [
       'Desarrollo de vistas, tarjetas de vacantes y formularios basados en roles (egresados, empresas y administradores) para la vinculación laboral universitaria.',
     category: 'web',
     tags: ['Vue.js', 'TypeScript', 'Tailwind CSS', 'Zod'],
-    image: '/images/udc.webp',
+    image: '/images/UniversityOfColima.webp',
     featured: true
   },
   {
@@ -66,7 +66,7 @@ export const projects: Project[] = [
       'Sistema embebido con ESP32 para monitoreo de condiciones ambientales en aulas universitarias utilizando sensores digitales, almacenamiento JSON local y mensajería MQTT.',
     category: 'iot',
     tags: ['ESP32', 'MicroPython', 'MQTT', 'IoT'],
-    image: '/images/programming.webp',
+    image: '/images/Programming.webp',
     featured: true
   },
   {
@@ -76,7 +76,7 @@ export const projects: Project[] = [
       'Maqueta automatizada de semáforo inteligente con detección vehicular mediante sensores ultrasónicos HC-SR04 y priorización dinámica de flujo con LEDs RGB PWM.',
     category: 'iot',
     tags: ['ESP32', 'C++', 'Sensores HC-SR04', 'Hardware'],
-    image: '/images/order.webp',
+    image: '/images/Order.webp',
     featured: true
   },
   {
@@ -86,7 +86,7 @@ export const projects: Project[] = [
       'Aplicación web interactiva para cifrado y descifrado de mensajes con validación de caracteres y copiado rápido al portapapeles. Proyecto del programa Oracle ONE.',
     category: 'web',
     tags: ['HTML5', 'CSS3', 'JavaScript'],
-    image: '/images/encriptador.webp',
+    image: '/images/Encriptador.webp',
     repoUrl: 'https://github.com/DarkOphanim/Encriptador',
     demoUrl: 'https://darkophanim.github.io/Encriptador/'
   },
@@ -97,7 +97,7 @@ export const projects: Project[] = [
       'Herramienta web enfocada en seguridad básica para transformar y fortalecer contraseñas aplicando reglas de complejidad.',
     category: 'web',
     tags: ['JavaScript', 'CSS3', 'Seguridad Web'],
-    image: '/images/complicador.webp',
+    image: '/images/Complicador.webp',
     repoUrl: 'https://github.com/DarkOphanim/ComplicadorDeContrasenhas',
     demoUrl: 'https://darkophanim.github.io/ComplicadorDeContrasenhas/'
   }
@@ -109,13 +109,13 @@ export const educationList: EducationItem[] = [
     degree: 'Ingeniería en Tecnologías de Internet',
     period: 'En curso',
     status: 'Estudiante activo',
-    logo: '/images/udc.webp'
+    logo: '/images/UniversityOfColima.webp'
   },
   {
     institution: 'Oracle Next Education (ONE) — Alura Latam',
     degree: 'Especialización en Desarrollo Front-End',
     period: 'Graduado',
     status: 'Completado',
-    logo: '/images/aluraOracleLogo.webp'
+    logo: '/images/AluraOracleLogo.webp'
   }
 ]
