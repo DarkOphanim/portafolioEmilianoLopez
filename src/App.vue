@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import Navbar from './components/Navbar.vue'
 import HeroSection from './components/HeroSection.vue'
+import AboutSection from './components/AboutSection.vue'
+import TechStackSection from './components/TechStackSection.vue'
+import ProjectsSection from './components/ProjectsSection.vue'
 </script>
 
 <template>
@@ -8,6 +11,9 @@ import HeroSection from './components/HeroSection.vue'
     <Navbar />
     <main>
       <HeroSection />
+      <AboutSection />
+      <TechStackSection />
+      <ProjectsSection />
     </main>
   </div>
 </template>
