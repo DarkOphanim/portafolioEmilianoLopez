@@ -4,6 +4,8 @@ import HeroSection from './components/HeroSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import TechStackSection from './components/TechStackSection.vue'
 import ProjectsSection from './components/ProjectsSection.vue'
+import EducationSection from './components/EducationSection.vue'
+import ContactFooter from './components/ContactFooter.vue'
 </script>
 
 <template>
@@ -14,6 +16,8 @@ import ProjectsSection from './components/ProjectsSection.vue'
       <AboutSection />
       <TechStackSection />
       <ProjectsSection />
+      <EducationSection />
     </main>
+    <ContactFooter />
   </div>
 </template>
