@@ -2,6 +2,10 @@
 import { ArrowDownRight, Github, Linkedin, Mail, MapPin } from 'lucide-vue-next'
 import { personalInfo, socialLinks } from '../data/portfolioData'
 
+const emit = defineEmits<{
+  openCv: []
+}>()
+
 const iconMap = {
   github: Github,
   linkedin: Linkedin,
@@ -66,6 +70,15 @@ const iconMap = {
             Ver proyectos
             <ArrowDownRight class="h-4 w-4" />
           </a>
+
+          <button
+            type="button"
+            class="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:bg-emerald-500/20"
+            @click="emit('openCv')"
+          >
+            <FileText class="h-4 w-4" />
+            Ver / Descargar CV
+          </button>
 
           <a
             href="#contacto"
