@@ -1,9 +1,10 @@
-export type ProjectCategory = 'web' | 'iot' | 'all'
+export type ProjectCategory = 'all' | 'web' | 'iot'
 
 export interface Project {
   id: string
   title: string
   description: string
+  cvBullets?: string[]
   category: Exclude<ProjectCategory, 'all'>
   tags: string[]
   image: string
@@ -23,6 +24,11 @@ export interface EducationItem {
   period: string
   status: string
   logo?: string
+}
+
+export interface LanguageItem {
+  language: string
+  level: string
 }
 
 export interface SocialLink {
