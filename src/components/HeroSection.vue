@@ -73,7 +73,7 @@ const iconMap = {
 
           <button
             type="button"
-            class="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:bg-emerald-500/20"
+            class="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:bg-emerald-500/20 cursor-pointer"
             @click="emit('openCv')"
           >
             <FileText class="h-4 w-4" />
