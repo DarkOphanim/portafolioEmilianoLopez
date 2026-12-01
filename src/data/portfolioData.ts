@@ -8,7 +8,7 @@ import type {
 
 export const personalInfo = {
   name: 'Emiliano López',
-  fullName: 'Adrián Emiliano López Ávalos',
+  fullName: 'Emiliano López Avalos',
   role: 'Desarrollador Frontend & Sistemas Embebidos / IoT',
   location: 'Colima, Colima, México',
   email: 'adrianemilianolopezavalos@gmail.com',
