@@ -47,7 +47,7 @@ const handlePrint = () => {
           <div class="flex items-center gap-2.5">
             <button
               type="button"
-              class="inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
+              class="inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400 cursor-pointer"
               @click="handlePrint"
             >
               <Printer class="h-4 w-4" />
@@ -57,7 +57,7 @@ const handlePrint = () => {
             <button
               type="button"
               aria-label="Cerrar vista previa de CV"
-              class="rounded-lg border border-slate-700 p-2 text-slate-300 transition hover:bg-slate-800 hover:text-white"
+              class="rounded-lg border border-slate-700 p-2 text-slate-300 transition hover:bg-slate-800 hover:text-white cursor-pointer"
               @click="emit('close')"
             >
               <X class="h-5 w-5" />
